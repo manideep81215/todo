@@ -1,0 +1,1422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <style>
+        /* .padding {
+            padding-left:60px;
+            padding-right:60px;
+            padding-top:50px;
+            font-family: poppins;
+        } */
+         .padding {
+            padding:17px;
+         }
+        .padding-2 {
+            padding:17px;
+            /* padding-left:150px;
+            padding-right:150px; */
+        }
+        .logos {
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            /* gap:8000px; */
+            margin-bottom:0;
+        }
+        .bank-logo {
+                height:50px;
+                max-width:190px;
+                margin-top:0;
+                object-fit:contain;
+            }
+        /* .bank-logo {
+            height:50px;
+            max-width:320px;
+            margin-top:0;
+        } */
+        /* .doconline-logo {
+            padding-left:880px;
+            height:50px;
+        } */
+         .doconline-logo {
+            height:38px;
+            max-width:140px;
+            object-fit:contain;
+            justify-content: space-between;
+            padding-left:260px;
+         }
+        /* .banner-img {
+            padding-top:60px;
+            height:420px; 
+            width:1290px;
+            width:100%;
+        } */
+         .banner-img {
+            width:100%;
+            display:block;
+            object-fit:cover;
+            padding-top:8px;
+            height:auto;
+            border-radius:10px;
+         }
+        .pricing-table {
+            /* display:grid;
+            grid-template-columns:280px repeat(7, 220px);
+            gap:20px;
+            padding:40px; */
+            display: none;
+            /* gap: 20px;
+            padding: 40px;
+            overflow: hidden;
+            position: relative; */
+            /* overflow-x: auto; */
+        }
+        .grid-lines {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 3;
+        }
+        .grid-line {
+            position: absolute;
+            left: 0;
+            right: 40px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.22);
+        }
+        /* .pricing-wrapper {
+            overflow-x:auto;
+            position:relative;
+        }
+        .feature-column {
+            position:sticky;
+            left:0;
+            z-index:10;
+            background:white;
+        } */
+        .h-size {
+            font-size:30px;
+            padding-bottom:14px;
+            margin-bottom:0;
+            color:#004a7f;
+            padding-left:17px;
+        }
+        .img-1 {
+            padding-top:0;
+            /* padding-top:30; */
+            width:150px;
+            padding-bottom:59px;
+        }
+        .txt-size {
+            font-size:13px;
+            color:#444;
+            margin:0;
+            line-height:1.45;
+            /* padding-bottom:12px; */
+        }   
+        .h2 {
+            font-size:28px;
+            /* font-weight:550; */
+            color:#004a7f;
+            margin-bottom:0;
+            padding-left:23px;
+            padding-top:6px;
+        }
+        .price-cut {
+            margin-top:0;
+            padding-top:8px;
+            /* padding-top:0; */
+            font-size:18px;
+            color:#ae282e;
+            margin-bottom:0;
+            padding-bottom:0;
+            padding-left:23px;
+        }
+        .price {
+            margin-top:0;
+            /* padding-top:0; */
+            padding-top:8px;
+            font-size:19px;
+            padding-left:23px;
+        }
+        .center {
+            text-align:center;
+        }
+        .buy-btn {
+            color:white;
+            background-color:#f06321;
+            border:none;
+            width:150px;
+            border-radius:5px;
+            height:30px;
+            margin-bottom: 17px;
+            margin-left:8px;
+        }
+        .img-2 {
+            height:22px;
+            padding-top:3px;
+            /* padding-bottom:12px; */
+            
+        }
+        .img-3 {
+            height:22px;
+             padding-top:15px; 
+            padding-bottom:0; 
+        }
+        .single-line {
+            padding:10px 0;
+            /* height:60px;
+            border-bottom:none;
+            padding-top:10px;
+            position: relative;
+            z-index: 4; */
+        }
+        .footer {
+            /* border-top: 3px solid #1a5fa8; */
+            padding: 16px 40px 20px;
+            text-align: center;
+        }
+        .footer-label {
+            font-size: 15px;
+            color: #1a5fa8;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            padding-bottom: 12px;
+        }
+        .footer-callback {
+            font-size: 20px;
+            color:#ae282e;
+            margin-bottom: 14px;
+        }
+        .callback-btn {
+            background: #f06321;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            width:150px;
+            height:30px;
+            /* padding: 8px 22px; */
+            font-size: 13px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            margin-left: 10px;
+            margin-bottom:11px;
+        }
+        .footer-note {
+            font-size: 9px;
+            color: #777;
+            line-height: 1.7;
+            /* max-width: 900px; */
+            /* margin: 0 auto; */
+            text-align: center;
+        }
+        .plan {
+            background:linear-gradient(to bottom, rgb(246, 243, 243), white );
+            /* background-color:rgb(246, 243, 243); */
+            border-radius:8px;
+            width:220px;
+            
+        }
+        .plan-recommended {
+            background:linear-gradient(to bottom, rgb(246, 243, 243), white );
+            /* background-color:rgb(246, 243, 243); */
+            border-radius:8px;
+        }
+        .scroll {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            overflow-y: hidden;
+            padding-bottom: 20px;
+            scroll-behavior: smooth;
+            flex: 1;
+            
+        }
+        .scroll::-webkit-scrollbar {
+            height: 10px;
+        }
+        .scroll::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        .scroll::-webkit-scrollbar-thumb {
+            background: #004a7f;
+            border-radius: 10px;
+        }
+        .scroll::-webkit-scrollbar-thumb:hover {
+            background: #003366;
+        }
+        .feature-column .table {
+            display: flex;
+            flex-direction: column;
+        }
+        .plan,
+        .plan-recommended {
+            background: linear-gradient(to bottom, rgb(246, 243, 243), white);
+            border-radius: 8px;
+            min-width: 220px;
+            max-width: 220px;
+            flex-shrink: 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        /* .plan-recommended {
+            border: 1px solid #f06321;
+            position: relative;
+            padding-top: 35px;
+        }
+        .plan-recommended::before {
+            content: "Recommended";
+            position:absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: #f06321;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 6px 0 15px 0;
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            text-align:left;
+            margin-bottom:0;
+        } */
+        .recommended-badge {
+                position:absolute;
+                top:0;
+                right:0;
+                background:#4caf7d;
+                color:#fff;
+                font-size:11px;
+                font-weight:600px;
+                padding:5px 14px;
+                border-radius:0 12px 0 10px;
+                letter-spacing:0.3px;
+            }
+        .h2-r {
+            font-size:30px;
+            color:#004a7f;
+            margin-bottom:0;
+            padding-left:23px;
+            margin-top:0;
+        }
+        .mobile-plans {
+            padding:10px 16px 20px;
+            display:flex;
+            flex-direction:column;
+            gap:16px;
+        }
+        .plan-card {
+            border:1px solid #5aa4ee;
+            border-radius:12px;
+            overflow:hidden;
+            background:#fff;
+            /* box-shadow:0 2px 8px rgba(0, 0, 0, 0.7); */
+            position:relative; 
+        }
+        .plan-card.plan-recommended-card {
+            border:1.5px solid #e8e8e8;
+        }
+        .plan-card-header {
+            padding:18px 18px 0;
+        }
+        .benefits-list {
+            padding:0 18px 4px;
+        }
+        .single-line:last-child {
+            border-bottom:none;
+        }
+        .text-size {
+            font-size:17px;
+            color:#444;
+            margin-bottom:0;
+            padding-left:14px;
+            margin-top:7px;
+        }
+        .benefit-value {
+            display:flex;
+            align-items:center;
+            gap:7px;
+            font-size:13px;
+            font-weight:500;
+            color:#222;
+            margin-top:0;
+            padding-top:0;
+            padding-left:14px;
+            margin-bottom:0;
+        }
+        .t-a {
+            font-size:17px;
+            color:#444;
+            padding-top:0;
+        }
+        .toggle-row {
+            padding:12px 18px 16px;
+        }
+        .toggle-btn {
+            background:none;
+            border:none;
+            color:#004a7f;
+            font-size:14px;
+            font-weight:600;
+            font-family:poppins;
+            cursor:pointer;
+            display:flex;
+            align-items:center;
+            gap:6px;
+            padding:0;
+        }
+        .toggle-btn svg {
+            /* width:16px; */
+            height:16px;
+            stroke:#004a7f;
+            fill:none;
+            stroke-width:2.5;
+            stroke-linecap:round;
+            stroke-linejoin:round;
+            transition:transform 0.3s;
+        }
+        .toggle-btn.open svg {
+            transform:rotate(180deg);
+        }
+        .collapsible {
+            display:none;
+        }
+        .collapsible.open {
+            display:block;
+        }
+        /* .mobile-plans {
+                display:none;
+                } */
+        @media (min-width:900px) {
+            /* ── FIX: Hide the standalone "Annual Plans Benefits" heading on desktop ── */
+            h3.h-size:not(.feature-column h3.h-size) {
+                display: none;
+            }
+
+            .padding {
+                padding:18px 60px;
+                padding-top:50px;
+            }
+            .logos {
+                margin-bottom:0;
+            }
+            /* .bank-logo {
+                height:50px;
+                width:180px;
+                margin-top:0;
+            } */
+            .bank-logo {
+                height:50px;
+                width:320px;
+                margin-bottom:0;
+            }
+            .doconline-logo {
+                padding-left:880px;
+                height:70px;
+                margin-bottom:0;
+            }
+            .doconline-logo {
+                height:50px;
+                width:auto;
+                margin-bottom:0;
+            }
+            .padding-2 {
+                padding-left:100px;
+                padding-right:100px;
+            }
+            .banner-img {
+               padding-top:60px;
+               height:420px; 
+               width:1290px;
+               border-radius:10px;
+            /* width:100%; */
+               object-fit:cover;
+            }
+            /* .banger-img {
+                padding-top:60px;
+                height:420px;
+                width:1290px;
+                object-fit:cover;
+            } */
+            .h-size {
+                font-size:30px;
+                text-align:center;
+                padding:36px 40px 14px;
+                padding-bottom:14px;
+                margin-bottom:0;
+            }
+            /* .mobile-plans {
+            padding:10px 16px 20px;
+            display:flex;
+            flex-direction:column;
+            gap:16px;
+            }  */
+            .mobile-plans {
+                display:none;
+                }
+            .pricing-table {
+                /* display:none; */
+                display:flex;
+                gap:20px;
+                padding:40px;
+                overflow:hidden;
+                position:relative;
+            }    
+            .feature-column {
+                min-width:260px;
+                max-width:260px;
+                flex-shrink:0;
+            }
+            .feature-column .h-size {
+                text-align:left;
+                padding:0 0 14px;
+                font-size:30px;
+                display: block; /* ensure feature column heading stays visible */
+            }
+            .h2 {
+            font-size:30px;
+            color:#004a7f;
+            margin-bottom:0;
+            padding-left:23px;
+            padding-top:6px;
+            }
+            .txt-size {
+                font-size:13px;
+            }
+            .img-1 {
+                width:150px;
+                display:block;
+                padding-bottom:59px;
+                padding-top:0;
+            }
+            .feature-column .single-line {
+                height:60px;
+                /* border-bottom:1px solid rgba(0, 0, 0, 0.12); */
+                display:flex;
+                align-items:center;
+                padding-top:10px;
+                position:relative;
+                z-index:4;
+            }
+            .scroll {
+                display: flex;
+                gap: 20px;
+                overflow-x: auto;
+                overflow-y: hidden;
+                padding-bottom: 20px;
+                scroll-behavior: smooth;
+                flex: 1;
+            /* display:grid;
+            grid-template-columns: repeat(7, 220px);
+            gap:30px;
+            overflow-x:auto; */
+            }
+            .scroll::-webkit-scrollbar {
+                height: 10px;
+            }
+            .scroll::-webkit-scrollbar-track {
+                background: #f1f1f1;
+                border-radius: 10px;
+            }
+            .scroll::-webkit-scrollbar-thumb {
+                background: #004a7f;
+                border-radius: 10px;
+            }
+            .scroll::-webkit-scrollbar-thumb:hover {
+                background: #003366;
+            }
+            .feature-column .table {
+                display: flex;
+                flex-direction: column;
+            }
+            .plan,
+            .plan-recommended {
+                background: linear-gradient(to bottom, rgb(246, 243, 243), white);
+                border-radius: 8px;
+                min-width: 220px;
+                max-width: 220px;
+                flex-shrink: 0;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            }
+            .plan-recommended {
+                border: 1px solid #f06321;
+                position: relative;
+                padding-top: 35px;
+            }
+            .plan-recommended::before {
+                content: "Recommended";
+                position:absolute;
+                top: 0;
+                left: 0;
+                background: #f06321;
+                color: white;
+                padding: 4px 12px;
+                border-radius: 6px 0 15px 0;
+                font-size: 10px;
+                font-weight: 600;
+                letter-spacing: 0.3px;
+                text-align:left;
+                margin-bottom:0;
+            }
+            .h2-r {
+                font-size:30px;
+                color:#004a7f;
+                margin-bottom:0;
+                padding-left:23px;
+                margin-top:0;
+            }
+            .price-cut {
+                margin-top:0;
+                padding-top:8px;
+             /* padding-top:0; */
+               font-size:18px;
+               color:#ae282e;
+               margin-bottom:0;
+               padding-bottom:0;
+               padding-left:23px;
+            }
+            .price {
+               margin-top:0;
+            /* padding-top:0; */
+               padding-top:8px;
+               font-size:19px;
+               padding-left:23px;
+            }
+            .center {
+                text-align:center;
+            }
+            .buy-btn {
+                color:white;
+                background-color:#f06321;
+                border:none;
+                width:150px;
+                border-radius:5px;
+                height:30px;
+                margin-bottom:30px;
+            }
+            .single-line {
+                height:60px;
+                border-bottom:none;
+                padding-top:10px;
+                position: relative;
+                z-index: 4;
+            }
+            .img-2 {height:22px; padding-top: 0; padding-bottom: 0;}
+            .img-3 {height:22px; padding-top: 0; padding-bottom: 0;}
+            .mobile-plans,
+            .toggle-row,
+            .collapsible,
+            .benefit-value,
+            .recommended-badge,
+            .play-card-header,
+            .play-card {
+                display:none !important;
+            }
+            .grid-lines {
+                position: absolute;
+                inset: 0;
+                pointer-events: none;
+                z-index: 3;
+            }
+            .grid-line {
+                position: absolute;
+                left: 0;
+                right: 40px;
+                border-bottom: 1px solid rgba(0, 0, 0, 0.22);
+            }
+            .footer {
+            /* border-top: 3px solid #1a5fa8; */
+                padding: 16px 40px 20px;
+            }
+            .footer-label {
+                font-size: 15px;
+                letter-spacing: 0.6px;
+            }
+            .footer-callback {
+                font-size:20px;
+            }
+            }
+        
+        /* .plan {
+            display:grid;
+            grid-template-columns:280px repeat(7, 200px);
+            gap:40px;
+        }
+        .plan-sub {
+            display:grid;
+            grid-template-columns:280px repeat(7, 200px);
+            gap:40px;
+        } */
+        /* .plan,
+        .plan-recommended,
+        .feature-column {
+            display:grid;
+            grid-template-rows:
+            auto
+            auto
+            autorepeat(12, 70px);
+        }
+        .plan {
+            display:grid;
+            grid-template-rows:
+            auto
+            auto
+            autorepeat(12, 70px);
+        }
+        .single-line {
+            border-bottom:1px solid lightgray;
+            display:flex;
+            align-items:center;
+            justify-content: center;
+            text-align:center;
+        }
+        .feature-column .single-line {
+            justify-content:flex-start;
+            text-align:left;
+        }
+        .single-line-2 {
+            display:flex;
+            align-items:center;
+            justify-content: center;
+            text-align:center;
+        } */
+    </style>
+</head>
+<body>
+
+    
+    
+
+    <section class="padding">
+    <div class="logos">
+        <img class="bank-logo" src="ICICI Bank_Co-branding_Logo/CMYK/ICICI Bank_Co-branding_Logo_CMYK.jpg">
+        <img class="doconline-logo" src="doconline-logo-removebg-preview-removebg-preview.png">
+    </div>
+    </section>
+
+    <section class="padding-2">
+        <div class="div-2">
+            <img class="banner-img" src="Banner_Image_Desktop.png">
+        </div>
+    </section>
+
+    <!-- This heading is visible on mobile only; hidden on desktop via CSS -->
+    <h3 class="h-size standalone-heading">Annual Plans Benefits</h3>
+    <div class="mobile-plans">
+
+        <div class="plan-card">
+            <div class="plan-card-header">
+            <div class="h2">Smart Health Elite</div>
+            <p class="price-cut"><del>INR 11,999</del></p>
+            <p class="price">INR 9,239 /year</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+    <div class="toggle-row">
+        <button class="toggle-btn" onclick="toggleBenefits(this)">Show All Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+    </div>
+    <div class="collapsible benefits-list">
+        <div class="single-line">
+            <p class="text-size">Unlimited doctor consultations with GP* in 14 languages</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a"></p>Unlimited Consultations</div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Access to doctors across 20+ specialties<sup>5</sup><br>(Excluding Dietitian, Psychologist, & Psychiatrist)</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a"></p>6 Consultations</div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Periodic health check-ups with home sample collection</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a"></p>4 Vouchers (60 Tests)</div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless pharmacy benefits</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">INR 2000</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Diet and nutrition sessions</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a"></p>12 Sessions</div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Mental wellness sessions</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a"></p>12 Sessions</div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless OPD across partner hospitals</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a"></p>4 Vouchers</div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Eye check-up vouchers</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a"></p>4 Vouchers</div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Dental cleaning and scaling vouchers</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a"></p>4 Vouchers</div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Complimentary insurance<sup>2</sup> benefit<br>(Hospi cash for 15 days)</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a"></p>INR 1000/Day for 4 members</div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Up to 30% discount at our partner centers</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a"></p>Up to 30%</div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Applicable for up to</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a"></p>4 Members</div>
+        </div>
+        <div class="toggle-row" style="padding:12px 0 4px">
+            <button class="toggle-btn open" onclick="toggleBenefits(this)">Less Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        </div>
+    </div>
+    </div>
+
+    <div class="plan-card plan-recomended-card">
+        <div class="recommended-badge">Recommended</div>
+        <div class="plan-card-header">
+            <div class="h2">Smart Health Pro</div>
+            <p class="price-cut"><del>INR 11,999</del></p>
+            <p class="price">INR 9,239 /year</p>
+            <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="collapsible open benefits-list">
+                <div class="single-line">
+                    <p class="text-size">Unlimited doctor consultations with GP* in 14 languages</p>
+                    <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Unlimited Consultations</p></div>
+                    </div>
+                <div class="single-line">
+                    <p class="text-size">Access to doctors across 20+ specialties<sup>5</sup><br>(Excluding Dietitian, Psychologist, & Psychiatrist)</p>
+                    <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">6 Consultations</p></div>
+                </div>
+        <div class="single-line">
+            <p class="text-size">Periodic health check-ups with home sample collection</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">4 Vouchers (60 Tests)</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless pharmacy benefits</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">INR 2000</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Diet and nutrition sessions</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">6 Sessions</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Mental wellness sessions</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">6 Sessions</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless OPD across partner hospitals</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">4 Vouchers</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Eye check-up vouchers</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">4 Vouchers</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Dental cleaning and scaling vouchers</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Complimentary insurance<sup>2</sup> benefit<br>(Hospi cash for 15 days)</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">INR 1000/Day for 4 members</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Up to 30% discount at our partner centers</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Up to 30%</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Applicable for up to</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">4 Members</p></div>
+        </div>
+        <div class="toggle-row" style="padding:12px 0 4px">
+            <button class="toggle-btn open" onclick="toggleBenefits(this)">Less Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        </div>
+        </div>
+    </div>
+
+    <div class="plan-card">
+            <div class="plan-card-header">
+            <div class="h2">Smart Health Max</div>
+            <p class="price-cut"><del>INR 5,999</del></p>
+            <p class="price">INR 4,619 /year</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+    <div class="toggle-row">
+        <button class="toggle-btn" onclick="toggleBenefits(this)">Show All Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+    </div>
+    <div class="collapsible benefits-list">
+        <div class="single-line">
+            <p class="text-size">Unlimited doctor consultations with GP* in 14 languages</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Unlimited Consultations</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Access to doctors across 20+ specialties<sup>5</sup><br>(Excluding Dietitian, Psychologist, & Psychiatrist)</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">6 Consultations</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Periodic health check-ups with home sample collection</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">2 Vouchers (60 Tests)</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless pharmacy benefits</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">INR 1000</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Diet and nutrition sessions</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Mental wellness sessions</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless OPD across partner hospitals</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Eye check-up vouchers</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Dental cleaning and scaling vouchers</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Complimentary insurance<sup>2</sup> benefit<br>(Hospi cash for 15 days)</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">INR 1000/Day for 2 members</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Up to 30% discount at our partner centers</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Up to 30%</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Applicable for up to</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">4 Members</p></div>
+        </div>
+        <div class="toggle-row" style="padding:12px 0 4px">
+            <button class="toggle-btn open" onclick="toggleBenefits(this)">Less Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        </div>
+    </div>
+    </div>
+
+    <div class="plan-card">
+            <div class="plan-card-header">
+            <div class="h2">Smart Health Plus</div>
+            <p class="price-cut"><del>INR 4,750</del></p>
+            <p class="price">INR 3,658 /year</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+    <div class="toggle-row">
+        <button class="toggle-btn" onclick="toggleBenefits(this)">Show All Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+    </div>
+    <div class="collapsible benefits-list">
+        <div class="single-line">
+            <p class="text-size">Unlimited doctor consultations with GP* in 14 languages</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Unlimited Consultations</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Access to doctors across 20+ specialties<sup>5</sup><br>(Excluding Dietitian, Psychologist, & Psychiatrist)</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">6 Consultations</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Periodic health check-ups with home sample collection</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">2 Vouchers (31 Tests)</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless pharmacy benefits</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">INR 500</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Diet and nutrition sessions</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Mental wellness sessions</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless OPD across partner hospitals</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Eye check-up vouchers</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Dental cleaning and scaling vouchers</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Complimentary insurance<sup>2</sup> benefit<br>(Hospi cash for 15 days)</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">INR 500/Day for 2 members</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Up to 30% discount at our partner centers</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Up to 30%</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Applicable for up to</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">4 Members</p></div>
+        </div>
+        <div class="toggle-row" style="padding:12px 0 4px">
+            <button class="toggle-btn open" onclick="toggleBenefits(this)">Less Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        </div>
+    </div>
+    </div>
+
+    <div class="plan-card">
+            <div class="plan-card-header">
+            <div class="h2">Smart Health Assist</div>
+            <p class="price-cut"><del>INR 3,299</del></p>
+            <p class="price">INR 2,540 /year</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+    <div class="toggle-row">
+        <button class="toggle-btn" onclick="toggleBenefits(this)">Show All Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+    </div>
+    <div class="collapsible benefits-list">
+        <div class="single-line">
+            <p class="text-size">Unlimited doctor consultations with GP* in 14 languages</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Unlimited Consultations</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Access to doctors across 20+ specialties<sup>5</sup><br>(Excluding Dietitian, Psychologist, & Psychiatrist)</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">6 Consultations</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Periodic health check-ups with home sample collection</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">1 Vouchers (31 Tests)</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless pharmacy benefits</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">INR 500</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Diet and nutrition sessions</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Mental wellness sessions</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless OPD across partner hospitals</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Eye check-up vouchers</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Dental cleaning and scaling vouchers</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Complimentary insurance<sup>2</sup> benefit<br>(Hospi cash for 15 days)</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">INR 500/Day for 2 members</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Up to 30% discount at our partner centers</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Up to 30%</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Applicable for up to</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">2 Members</p></div>
+        </div>
+        <div class="toggle-row" style="padding:12px 0 4px">
+            <button class="toggle-btn open" onclick="toggleBenefits(this)">Less Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        </div>
+    </div>
+    </div>
+
+    <div class="plan-card">
+            <div class="plan-card-header">
+            <div class="h2">Smart Health Select</div>
+            <p class="price-cut"><del>INR 2,199</del></p>
+            <p class="price">INR 1,693 /year</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+    <div class="toggle-row">
+        <button class="toggle-btn" onclick="toggleBenefits(this)">Show All Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+    </div>
+    <div class="collapsible benefits-list">
+        <div class="single-line">
+            <p class="text-size">Unlimited doctor consultations with GP* in 14 languages</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Unlimited Consultations</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Access to doctors across 20+ specialties<sup>5</sup><br>(Excluding Dietitian, Psychologist, & Psychiatrist)</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">6 Consultations</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Periodic health check-ups with home sample collection</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">1 Vouchers (31 Tests)</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless pharmacy benefits</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Diet and nutrition sessions</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Mental wellness sessions</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless OPD across partner hospitals</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Eye check-up vouchers</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Dental cleaning and scaling vouchers</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Complimentary insurance<sup>2</sup> benefit<br>(Hospi cash for 15 days)</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Up to 30% discount at our partner centers</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Up to 30%</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Applicable for up to</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">2 Members</p></div>
+        </div>
+        <div class="toggle-row" style="padding:12px 0 4px">
+            <button class="toggle-btn open" onclick="toggleBenefits(this)">Less Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        </div>
+    </div>
+    </div>
+
+    <div class="plan-card">
+            <div class="plan-card-header">
+            <div class="h2">Smart Health Lite</div>
+            <p class="price-cut"><del>INR 1,099</del></p>
+            <p class="price">INR 846 /year</p>
+        <button class="buy-btn">Buy Now</button>
+    </div>
+    <div class="toggle-row">
+        <button class="toggle-btn" onclick="toggleBenefits(this)">Show All Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+    </div>
+    <div class="collapsible benefits-list">
+        <div class="single-line">
+            <p class="text-size">Unlimited doctor consultations with GP* in 14 languages</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Unlimited Consultations</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Access to doctors across 20+ specialties<sup>5</sup><br>(Excluding Dietitian, Psychologist, & Psychiatrist)</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">6 Consultations</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Periodic health check-ups<br> with home sample collection</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless pharmacy benefits</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Diet and nutrition sessions</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Mental wellness sessions</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Cashless OPD across partner hospitals</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Eye check-up vouchers</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Dental cleaning and scaling vouchers</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Complimentary insurance<sup>2</sup> benefit<br>(Hospi cash for 15 days)</p>
+            <div class="benefit-value"><img class="img-3" src="Assests/Img_3.png"></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Up to 30% discount at our partner centers</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">Up to 30%</p></div>
+        </div>
+        <div class="single-line">
+            <p class="text-size">Applicable for up to</p>
+            <div class="benefit-value"><img class="img-2" src="Assests/Img_2.png"><p class="t-a">2 Members</p></div>
+        </div>
+        <div class="toggle-row" style="padding:12px 0 4px">
+            <button class="toggle-btn open" onclick="toggleBenefits(this)">Less Benefits<svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></button>
+        </div>
+    </div>
+    </div>
+    </div>
+    
+    <section class="padding-2">
+        <div class="pricing-table">
+            <div class="feature-column">
+                <h3 class="h-size">Annual<br>Plan<br>Benefits</h3>
+                <img class="img-1" src="Assests/img_1.png">
+                <div class="table">
+                <div class="single-line"><p class="txt-size">Unlimited doctor consultations<br>with GP* in 14 languages</p></div>
+                <div class="single-line"><p class="txt-size">Access to doctors across 20+ specialties<sup>5</sup><br>(Excluding Dietitian, Psychologist, & Psychiatrist)</p></div>
+                <div class="single-line"><p class="txt-size">Periodic health check-ups<br> with home sample collection</p></div>
+                <div class="single-line"><p class="txt-size">Cashless pharmacy benefits</p></div>
+                <div class="single-line"><p class="txt-size">Diet and nutrition sessions</p></div>
+                <div class="single-line"><p class="txt-size">Mental wellness sessions</p></div>
+                <div class="single-line"><p class="txt-size">Cashless OPD across partner hospitals</p></div>
+                <div class="single-line"><p class="txt-size">Eye check-up vouchers</p></div>
+                <div class="single-line"><p class="txt-size">Dental cleaning and scaling vouchers</p></div>
+                <div class="single-line"><p class="txt-size">Complimentary insurance<sup>2</sup> benefit<br>(Hospi cash for 15 days)</p></div>
+                <div class="single-line"><p class="txt-size">Up to 30% discount at our partner centers</p></div>
+                <div class="single-line"><p class="txt-size">Applicable for up to</p></div>
+            </div>
+            </div>
+            
+            <div class="scroll">
+            <div class="plan">
+                <h3 class="h2">Smart Health<br>Elite</h3>
+                <p class="price-cut"><del>INR 11,999</del></p>
+                <p class="price">INR 9,239 /year</p>
+                <div class="center">
+                <button class="buy-btn">Buy Now</button><br>
+                <div class="table">
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">6<br>Consultations</p></div>
+                <div class="single-line"><p class="txt-size">4<br>Vouchers (60 Tests)</p></div>
+                <div class="single-line"><p class="txt-size">INR 2000</p></div>
+                <div class="single-line"><p class="txt-size">12<br>Sessions</p></div>
+                <div class="single-line"><p class="txt-size">12<br>Sessions</p></div>
+                <div class="single-line"><p class="txt-size">4<br>Vochers</p></div>
+                <div class="single-line"><p class="txt-size">4<br>Vochers</p></div>
+                <div class="single-line"><p class="txt-size">4<br>Vochers</p></div>
+                <div class="single-line"><p class="txt-size">NR 1000/Day<br>for 4 members</p></div>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">4<br>Members</p></div>
+                </div>
+                </div>
+            </div>
+            
+
+            
+            <div class="plan-recommended">
+                <h3 class="h2-r">Smart Health<br>Pro</h3>
+                <p class="price-cut"><del>INR 8,999</del></p>
+                <p class="price">INR 6,929 /year</p>
+                <div class="center">
+                <button class="buy-btn">Buy Now</button><br>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">6<br>Consultations</p></div>
+                <div class="single-line"><p class="txt-size">4<br>Vouchers (60 Tests)</p></div>
+                <div class="single-line"><p class="txt-size">INR 2000</p></div>
+                <div class="single-line"><p class="txt-size">6<br>Sessions</p></div>
+                <div class="single-line"><p class="txt-size">6<br>Sessions</p></div>
+                <div class="single-line"><p class="txt-size">4<br>Vochers</p></div>
+                <div class="single-line"><p class="txt-size">4<br>Vochers</p></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"></div>
+                <div class="single-line"><p class="txt-size">INR 1000/Day<br>for 2 members</p></div>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">4<br>Members</p></div>
+                </div>
+            </div>
+            
+
+            <div class="plan">
+                <h3 class="h2">Smart Health<br>Max</h3>
+                <p class="price-cut"><del>INR 5,999</del></p>
+                <p class="price">INR 4,619 /year</p>
+                <div class="center">
+                <button class="buy-btn">Buy Now</button><br>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">6<br>Consultations</p></div>
+                <div class="single-line"><p class="txt-size">2<br>Vouchers (60 Tests)</p></div>
+                <div class="single-line"><p class="txt-size">INR 1000</p></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"></div>
+                <div class="single-line"><p class="txt-size">INR 1000/Day<br>for 2 members</p></div>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">4<br>Members</p></div>
+                </div>
+            </div>
+
+            <div class="plan">
+                <h3 class="h2">Smart Health<br>Plus</h3>
+                <p class="price-cut"><del>INR 4,750</del></p>
+                <p class="price">INR 3,658 /year</p>
+                <div class="center">
+                <button class="buy-btn">Buy Now</button><br>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">6<br>Consultations</p></div>
+                <div class="single-line"><p class="txt-size">2<br>Vouchers (31 Tests)</p></div>
+                <div class="single-line"><p class="txt-size">INR 500</p></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"></div>
+                <div class="single-line"><p class="txt-size">INR 500/Day<br>for 2 members</p></div>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">4<br>Members</p></div>
+                </div>
+            </div>
+
+            <div class="plan">
+                <h3 class="h2">Smart Health<br>Assist</h3>
+                <p class="price-cut"><del>INR 3,299</del></p>
+                <p class="price">INR 2,540 /year</p>
+                <div class="center">
+                <button class="buy-btn">Buy Now</button><br>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">6<br>Consultations</p></div>
+                <div class="single-line"><p class="txt-size">1<br>Vouchers (31 Tests)</p></div>
+                <div class="single-line"><p class="txt-size">INR 500</p></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"></div>
+                <div class="single-line"><p class="txt-size">INR 500/Day<br>for 2 members</p></div>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">2<br>Members</p></div>
+                </div>
+            </div>
+
+            <div class="plan">
+                <h3 class="h2">Smart Health<br>Select</h3>
+                <p class="price-cut"><del>INR 2,199</del></p>
+                <p class="price">INR 1,693 /year</p>
+                <div class="center">
+                <button class="buy-btn">Buy Now</button><br>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">6<br>Consultations</p></div>
+                <div class="single-line"><p class="txt-size">1<br>Vouchers (31 Tests)</p></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">2<br>Members</p></div>
+                </div>
+            </div>
+
+            <div class="plan">
+                <h3 class="h2">Smart Health<br>Lite</h3>
+                <p class="price-cut"><del>INR 1,099</del></p>
+                <p class="price">INR 846 /year</p>
+                <div class="center">
+                <button class="buy-btn">Buy Now</button><br>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">6<br>Consultations</p></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-3" src="Assests/Img_3.png"><br></div>
+                <div class="single-line"><img class="img-2" src="Assests/Img_2.png"></div>
+                <div class="single-line"><p class="txt-size">2<br>Members</p></div>
+                </div>
+            </div>
+            </div>
+
+        </div>
+
+        <div class="footer">
+    <p class="footer-label">Products Exclusively Designed for ICICI Bank Limited</p>
+    <p class="footer-callback">
+        Need more details?
+        <button class="callback-btn">Request a callback</button>
+    </p>
+    <p class="footer-note">
+        * General Physician | ¹ Health Check-up services are exclusively available for adults. |
+        ² Insurance benefits cover an age band from 91 days to 65 years. |
+        ³ All discounts are valid only when utilized at our partner network hospitals, clinics, labs and pharmacies. |
+        ⁴ All benefits will be replenished in the 2nd year. |
+        ⁵ Customers can opt for a maximum of 18 consultations in total across these three services.
+    </p>
+</div>
+       
+    </section>
+    <script>
+        // ── FIX: Unified toggle function — handles both "toggleBenefits" and old "toggleBenifits" typo ──
+        function toggleBenefits(btn) {
+            const card = btn.closest('.plan-card');
+            const collapsible = card.querySelector('.collapsible');
+            const isOpen = collapsible.classList.contains('open');
+
+            if (isOpen) {
+                collapsible.classList.remove('open');
+                const outerToggle = card.querySelector('.toggle-row:not(.collapsible .toggle-row)');
+                if (outerToggle) {
+                    outerToggle.style.display = '';
+                    outerToggle.querySelector('.toggle-btn').classList.remove('open');
+                }
+            } else {
+                collapsible.classList.add('open');
+                const outerToggle = card.querySelector('.toggle-row:not(.collapsible .toggle-row)');
+                if (outerToggle) outerToggle.style.display = 'none';
+            }
+        }
+        // Alias for backwards compatibility with any remaining typo references
+        var toggleBenifits = toggleBenefits;
+
+        document.querySelectorAll('.plan-card').forEach(card => {
+           const collapsible = card.querySelector('.collapsible');
+           const outerToggle = card.querySelector('.toggle-row:not(.collapsible .toggle-row)');
+           if (collapsible && collapsible.classList.contains('open') && outerToggle) {
+               outerToggle.style.display = 'none';
+           }
+       });
+
+        (function () {
+            const pricingTable = document.querySelector('.pricing-table');
+            const featureRows = Array.from(document.querySelectorAll('.feature-column .table .single-line'));
+
+            if (!pricingTable || featureRows.length === 0) {
+                return;
+            }
+
+            const lineLayer = document.createElement('div');
+            lineLayer.className = 'grid-lines';
+            pricingTable.appendChild(lineLayer);
+
+            function renderGridLines() {
+                lineLayer.innerHTML = '';
+
+                const tableTop = pricingTable.getBoundingClientRect().top + window.scrollY;
+                const rowsToDraw = featureRows.slice(0, -1);
+
+                rowsToDraw.forEach((row) => {
+                    const rowBottom = row.getBoundingClientRect().bottom + window.scrollY - tableTop;
+                    const line = document.createElement('div');
+                    line.className = 'grid-line';
+                    line.style.top = `${rowBottom}px`;
+                    lineLayer.appendChild(line);
+                });
+            }
+
+            window.addEventListener('load', renderGridLines);
+            window.addEventListener('resize', renderGridLines);
+            renderGridLines();
+        }());
+    </script>
+</body>
+</html>
